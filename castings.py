@@ -1,0 +1,6 @@
+x = int(243431)   
+y = int(2283737.8775434) 
+z = int("3")
+print(x)
+print(y)
+print(z)
